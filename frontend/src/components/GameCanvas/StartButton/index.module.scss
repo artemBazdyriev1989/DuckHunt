@@ -1,0 +1,58 @@
+.wrapper {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  inset: 0;
+  right: 75px;
+
+  background: rgba(0, 0, 0, 0.5);
+
+  &__panel {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    align-items: center;
+    padding: 20px 24px;
+    border-radius: 16px;
+    background: rgba(0, 0, 0, 0.75);
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.9);
+  }
+
+  &__label {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    color: #fff;
+  }
+
+  &__select {
+    min-width: 220px;
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: 2px solid rgba(255, 255, 255, 0.7);
+    background: rgba(0, 0, 0, 0.8);
+    color: #fff;
+    font-size: 14px;
+    outline: none;
+    cursor: pointer;
+  }
+
+  &__btn {
+    padding: 16px 28px;
+    border-radius: 12px;
+    background: linear-gradient(
+      135deg,
+      rgba(255, 215, 0, 0.95),
+      rgba(255, 140, 0, 0.95)
+    );
+    color: #111;
+    font-size: 22px;
+    font-weight: 700;
+    box-shadow: 0 0 25px rgba(0, 0, 0, 0.9);
+    border: 3px solid #fff;
+    cursor: pointer;
+  }
+}
